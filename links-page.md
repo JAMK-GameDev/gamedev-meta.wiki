@@ -1,5 +1,7 @@
 # Free resources & useful links
 
+## Assets
+
 ## Graphics
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
