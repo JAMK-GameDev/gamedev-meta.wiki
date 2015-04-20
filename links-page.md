@@ -6,6 +6,8 @@
 
 [Free to use 2D space game assets](http://www.reddit.com/r/gamedev/comments/1wgibg/free_to_use_cc_zero_space_assets_295_sprites/)
 
+[Free to use 2D physic game assets](http://www.reddit.com/r/gamedev/comments/2cs02k/free_to_use_public_domain_assets_for_physics/)
+
 ## Graphics
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
