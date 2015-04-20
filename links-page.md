@@ -12,6 +12,8 @@ Here we can gather useful and free resources to use.
 
 [Free to use 2D board game assets](http://www.reddit.com/r/gamedev/comments/267kq4/completely_free_to_use_virtual_boardgame_assets/)
 
+[Free to use 2D rpg styled sprites](http://blogoscoped.com/archive/2006-08-08-n51.html)
+
 ## Graphics
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
