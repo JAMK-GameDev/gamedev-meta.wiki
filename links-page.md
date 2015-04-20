@@ -25,3 +25,7 @@ Here we can gather useful and free resources to use.
 [Roguelike random-dungeon generation](http://www.reddit.com/r/gamedev/comments/2lyqki/three_techniques_to_procedurally_generate)
 
 ## Sound
+
+## Links for other pages
+
+[UnityPatterns, lots of free and useful stuff](http://unitypatterns.com)
