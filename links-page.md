@@ -2,6 +2,8 @@
 
 ## Assets
 
+[Free to use isometric tower defense assets](http://www.reddit.com/r/gamedev/comments/2rus1q/free_to_use_isometric_tower_defense_assets_cc0/ )
+
 ## Graphics
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
