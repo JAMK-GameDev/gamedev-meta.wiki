@@ -5,3 +5,5 @@ This is the base repository for JAMK game developers. We can use this to share i
 ## Some sub-pages here
 
 [Free resources and useful links](links-page)
+
+![](http://i.imgur.com/of17ilp.jpg)
