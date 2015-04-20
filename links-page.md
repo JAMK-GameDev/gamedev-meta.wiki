@@ -8,6 +8,8 @@
 
 [Free to use 2D physic game assets](http://www.reddit.com/r/gamedev/comments/2cs02k/free_to_use_public_domain_assets_for_physics/)
 
+[Free to use 2D board game assets](http://www.reddit.com/r/gamedev/comments/267kq4/completely_free_to_use_virtual_boardgame_assets/)
+
 ## Graphics
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
