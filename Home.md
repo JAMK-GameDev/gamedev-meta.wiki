@@ -4,6 +4,6 @@ This is the base repository for JAMK game developers. We can use this to share i
 
 ## Some sub-pages here
 
-[Learning material on Github?](learn-page)
+[Tutorial links](tutorial-page)
 
 [Free resources and useful links](links-page)
