@@ -1,3 +1,3 @@
 This is the base repository for JAMK game developers.
 
-We could gather materials and information here?
+[Free resources and useful links](links-page)
