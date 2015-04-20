@@ -18,6 +18,8 @@ Here we can gather useful and free resources to use.
 
 [AwesomeBump, free tool to generate bump maps from single images](https://github.com/kmkolasinski/AwesomeBump)
 
+[128 free environmental textures from Pixar, bump/normal maps included](https://community.renderman.pixar.com/article/114/library-pixar-one-twenty-eight.html)
+
 ## Code
 
 [Simple object pooling script](https://gist.github.com/quill18/5a7cfffae68892621267)
