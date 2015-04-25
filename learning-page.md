@@ -1,4 +1,4 @@
-# Tutorials
+# Learning material
 
 [Stanford University lecture series](https://www.youtube.com/playlist?list=PLCYxHnlfd7Yw9620X17KBbPSqcLFkRetO)
 
