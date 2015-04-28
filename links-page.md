@@ -31,3 +31,5 @@ Here we can gather useful and free resources to use.
 ## Links for other pages
 
 [UnityPatterns, lots of free and useful stuff](http://unitypatterns.com)
+
+[Examples of Unity 5's new graphical features as used in Republique, incl. link to project files at Asset Store](http://blogs.unity3d.com/2015/04/17/the-republique-remastered-in-unity-5-learn-project-is-here/)
